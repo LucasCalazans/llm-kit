@@ -60,6 +60,9 @@ _PRICING_USD_PER_MTOK: dict[str, tuple[float, float, float, float]] = {
     # 3.7 Flash is on introductory pricing through 2026-12-31; it doubles to
     # (1.50, 7.50) on 2027-01-01. See PRICING_REVIEW_DATES.
     "gemini-3.7-flash": (0.75, 3.75, 0.075, 0.75),
+    # 3.8 Flash (verified on ai.google.dev, Gemini 3.8 Flash, 2026-12-10) is on
+    # the same introductory rate; it doubles to (1.50, 7.50) on 2027-01-01.
+    "gemini-3.8-flash": (0.75, 3.75, 0.075, 0.75),
     "gemini-3.6-flash": (0.75, 3.75, 0.075, 0.75),
     "gemini-3.5-flash": (1.50, 9.00, 0.15, 1.50),
     # 3.1 Pro is tiered by prompt size: (2.00, 12.00) at <=200k tokens and
@@ -89,6 +92,7 @@ _PRICING_USD_PER_MTOK: dict[str, tuple[float, float, float, float]] = {
 # instead of re-deriving it.
 PRICING_REVIEW_DATES: dict[str, str] = {
     "gemini-3.7-flash": "2027-01-01 — introductory rate ends, doubles to (1.50, 7.50)",
+    "gemini-3.8-flash": "2027-01-01 — introductory rate ends, doubles to (1.50, 7.50)",
     "claude-sonnet-5": "2026-08-31 — introductory (2.00, 10.00) ends; table already carries the standard rate",
 }
 

@@ -143,6 +143,7 @@ def test_summarize_costs_empty_returns_zero_totals():
         ("claude-sonnet-5", 3.00),
         ("claude-fable-5", 10.00),
         ("gemini-3.7-flash", 0.75),
+        ("gemini-3.8-flash", 0.75),
         ("gpt-5.6-luna", 0.20),
         ("gpt-5.6-sol", 5.00),
         ("gpt-5", 1.25),  # shorter row still reachable when nothing longer matches
